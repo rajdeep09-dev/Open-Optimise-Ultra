@@ -1,0 +1,51 @@
+COMMERCIAL LICENSE AGREEMENT — ULTRA EDITION
+
+Open-Optimise Ultra — Enterprise Cost Optimizer for OpenClaw
+Copyright (c) 2026 rajdeep09-dev. All rights reserved.
+
+1. GRANT OF LICENSE
+This license grants the purchaser ("Licensee") a non-exclusive, non-transferable,
+perpetual right to use this software ("Software") on up to FIVE (5) OpenClaw instances.
+
+2. PERMITTED USES
+- Install and use on up to 5 OpenClaw instances
+- Fleet management across all licensed instances
+- Modify the Software for internal use
+- Use within an organization on licensed instances
+- Create backups for archival purposes
+- Use the REST API for internal monitoring integration
+
+3. RESTRICTIONS
+- Do NOT redistribute, resell, sublicense, or share this Software
+- Do NOT use on more than 5 instances without additional licenses
+- Do NOT remove or alter copyright notices or license terms
+- Do NOT publish the source code publicly
+
+4. ENTERPRISE LICENSING
+For use across more than 5 instances, contact the author for
+enterprise licensing. Unlimited-instance licenses available.
+
+5. UPDATES
+The Licensee is entitled to all updates to the major version purchased
+(e.g., v7.x.x) plus 12 months of priority support.
+
+6. SUPPORT
+Ultra license includes:
+- 12 months priority email support
+- Bug fixes within 48 hours
+- Feature requests considered with priority
+
+7. WARRANTY DISCLAIMER
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+8. LIMITATION OF LIABILITY
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
+
+9. TERMINATION
+This license terminates immediately if the Licensee breaches any term.
+Upon termination, the Licensee must destroy all copies of the Software.
+
+For licensing inquiries: https://github.com/rajdeep09-dev
